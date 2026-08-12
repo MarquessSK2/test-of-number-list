@@ -1,0 +1,13 @@
+print(' YOUR HELPER (help listing numbers) ')
+your_things = [float(x) for x in input('Your list of numbers:' ).split()]
+total_parts = len(your_things)
+total_of_numbers = sum(your_things)
+print('The total of your numbers are:', total_of_numbers)
+print()
+print('The number of items in your list is:', total_parts)
+print()
+print('The average of your numbers are:', total_of_numbers / total_parts)
+print()
+print('The biggest number in your list is:', max(your_things))
+print()
+print('The smallest number in your list is:', min(your_things))
