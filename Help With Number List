@@ -1,5 +1,5 @@
 print(' YOUR HELPER (help listing numbers) ')
-your_things = [float(x) for x in input('Your list of numbers:' ).split()]
+your_things = [float(x) for x in input('Your list of numbers:' ).split(',')]
 total_parts = len(your_things)
 total_of_numbers = sum(your_things)
 print('The total of your numbers are:', total_of_numbers)
